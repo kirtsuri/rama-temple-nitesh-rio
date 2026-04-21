@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sri Rama Temple — Nitesh Rio, Bengaluru | Sri Rama Seva Public Religious Trust</title>
+<meta name="description" content="Sri Rama Temple at Nitesh Rio Layout, Off Kanakapura Road, Bengaluru. A spiritual, cultural and dharmic centre dedicated to Bhagwan Sri Rama Parivara. Donate, participate in seva, and join the community." />
+<meta name="theme-color" content="#a8331a" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Sri Rama Temple — Nitesh Rio, Bengaluru" />
+<meta property="og:description" content="Join us in building a sacred space for Bhagwan Sri Rama at Nitesh Rio, Bengaluru." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="assets/logo.jpg" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+
+<style>
+  :root {
+    --saffron: #d97706;
+    --saffron-dark: #b45309;
+    --maroon: #8a1c0f;
+    --maroon-dark: #6b1209;
+    --gold: #c9a13b;
+    --gold-light: #e8c97a;
+    --cream: #fdf8ed;
+    --cream-warm: #faf0d9;
+    --ink: #2b1a0f;
+    --ink-soft: #4a3624;
+    --muted: #7a6651;
+    --border: #e6d4a8;
+    --shadow: 0 6px 24px rgba(138, 28, 15, 0.08);
+    --shadow-lg: 0 12px 40px rgba(138, 28, 15, 0.15);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: 'Noto Sans', system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.65;
+    font-size: 16px;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: var(--maroon);
+    line-height: 1.2;
+    font-weight: 700;
+  }
+  .kn { font-family: 'Noto Sans Kannada', sans-serif; font-weight: 600; }
+
+  /* ===== TOP BAR ===== */
+  .topbar {
+    background: var(--maroon-dark);
+    color: var(--cream);
+    font-size: 0.85rem;
+    padding: 0.5rem 0;
+    text-align: center;
+    letter-spacing: 0.5px;
+  }
+  .topbar .om { color: var(--gold-light); margin: 0 0.5rem; }
+
+  /* ===== HEADER / NAV ===== */
+  header.site-header {
+    background: linear-gradient(180deg, #fff8e7 0%, var(--cream) 100%);
+    border-bottom: 3px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow);
+  }
+  .nav-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .brand { display: flex; align-items: center; gap: 0.85rem; text-decoration: none; }
+  .brand img { width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--gold); }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+  .brand-text .en { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; color: var(--maroon); font-weight: 700; }
+  .brand-text .kn { font-size: 0.85rem; color: var(--saffron-dark); }
+
+  nav ul { list-style: none; display: flex; gap: 1.5rem; align-items: center; }
+  nav a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+    padding: 0.4rem 0;
+    border-bottom: 2px solid transparent;
+  }
+  nav a:hover { color: var(--maroon); border-bottom-color: var(--saffron); }
+  .donate-btn {
+    background: linear-gradient(135deg, var(--saffron) 0%, var(--maroon) 100%);
+    color: white !important;
+    padding: 0.55rem 1.25rem !important;
+    border-radius: 6px;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0 3px 10px rgba(217, 119, 6, 0.35);
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .donate-btn:hover { transform: translateY(-1px); box-shadow: 0 5px 14px rgba(217, 119, 6, 0.45); }
+
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    color: var(--maroon);
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    background:
+      linear-gradient(135deg, rgba(138, 28, 15, 0.92) 0%, rgba(180, 83, 9, 0.88) 100%),
+      radial-gradient(circle at top right, var(--gold-light), transparent 70%);
+    color: var(--cream);
+    padding: 4rem 1.25rem 5rem;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(232, 201, 122, 0.15) 0%, transparent 40%),
+      radial-gradient(circle at 80% 70%, rgba(232, 201, 122, 0.1) 0%, transparent 40%);
+    pointer-events: none;
+  }
+  .hero-content { position: relative; max-width: 900px; margin: 0 auto; }
+  .hero .om-symbol {
+    display: inline-block;
+    font-size: 2.5rem;
+    color: var(--gold-light);
+    margin-bottom: 1rem;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+  .hero h1 {
+    color: var(--cream);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 0.5rem;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+  }
+  .hero .kn-title {
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    color: var(--gold-light);
+    margin-bottom: 1.5rem;
+  }
+  .hero .tagline {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    opacity: 0.95;
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .hero-cta {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-block;
+    padding: 0.85rem 1.75rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: transform 0.15s, box-shadow 0.15s;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-primary {
+    background: var(--cream);
+    color: var(--maroon);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); }
+  .btn-outline {
+    background: transparent;
+    color: var(--cream);
+    border: 2px solid var(--gold-light);
+  }
+  .btn-outline:hover { background: var(--gold-light); color: var(--maroon-dark); }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 4rem 1.25rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .section-title {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+  }
+  .section-kn {
+    text-align: center;
+    color: var(--saffron-dark);
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+  }
+  .section-divider {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: var(--gold);
+    font-size: 1.5rem;
+    letter-spacing: 0.5rem;
+  }
+
+  /* ===== ABOUT ===== */
+  .about { background: var(--cream); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .about-text p { margin-bottom: 1rem; color: var(--ink-soft); font-size: 1.05rem; }
+  .about-text strong { color: var(--maroon); }
+  .about-image { text-align: center; }
+  .about-image img {
+    max-width: 100%;
+    width: 380px;
+    border-radius: 50%;
+    border: 6px solid var(--gold);
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* ===== PURPOSE ===== */
+  .purpose { background: linear-gradient(180deg, var(--cream-warm) 0%, var(--cream) 100%); }
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  .card {
+    background: white;
+    padding: 1.75rem 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+  .card-icon {
+    font-size: 2.25rem;
+    margin-bottom: 0.75rem;
+    display: block;
+  }
+  .card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: var(--maroon);
+  }
+  .card p { color: var(--ink-soft); font-size: 0.95rem; }
+
+  /* ===== TRANSPARENCY ===== */
+  .transparency { background: var(--cream); }
+  .trust-points {
+    max-width: 800px;
+    margin: 2rem auto 0;
+    display: grid;
+    gap: 1rem;
+  }
+  .trust-point {
+    background: white;
+    border-left: 4px solid var(--saffron);
+    padding: 1.25rem 1.5rem;
+    border-radius: 0 8px 8px 0;
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .trust-point .check {
+    color: var(--saffron);
+    font-size: 1.4rem;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+  .trust-point p { color: var(--ink-soft); }
+  .trust-point strong { color: var(--maroon); }
+
+  /* ===== SEVA ===== */
+  .seva { background: linear-gradient(180deg, var(--cream) 0%, var(--cream-warm) 100%); }
+  .seva-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  .seva-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+  }
+  .seva-card-header {
+    background: linear-gradient(135deg, var(--maroon) 0%, var(--saffron-dark) 100%);
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .seva-card-header h3 { color: white; font-size: 1.5rem; margin-bottom: 0.25rem; }
+  .seva-amount {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--gold-light);
+    margin-top: 0.5rem;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .seva-card-body { padding: 1.5rem; flex: 1; }
+  .seva-card-body p { color: var(--ink-soft); margin-bottom: 1rem; font-size: 0.95rem; }
+  .seva-contacts { margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--border); }
+  .seva-contacts strong { color: var(--maroon); display: block; margin-bottom: 0.5rem; font-size: 0.9rem; }
+  .seva-contacts a {
+    display: inline-block;
+    color: var(--saffron-dark);
+    text-decoration: none;
+    font-weight: 500;
+    margin-right: 0.75rem;
+    margin-bottom: 0.35rem;
+    padding: 0.3rem 0.7rem;
+    background: var(--cream-warm);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+  }
+  .seva-contacts a:hover { background: var(--gold-light); color: var(--maroon-dark); }
+
+  /* ===== DONATE ===== */
+  .donate {
+    background: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-dark) 100%);
+    color: var(--cream);
+    position: relative;
+  }
+  .donate .section-title { color: var(--gold-light); }
+  .donate .section-kn { color: var(--gold-light); }
+  .donate .section-divider { color: var(--gold-light); }
+  .donate-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1rem;
+  }
+  .donate-card {
+    background: rgba(253, 248, 237, 0.97);
+    color: var(--ink);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-lg);
+  }
+  .donate-card h3 {
+    color: var(--maroon);
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+    text-align: center;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--gold);
+  }
+  .bank-details { margin-bottom: 1rem; }
+  .bank-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.65rem 0;
+    border-bottom: 1px dashed var(--border);
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .bank-row:last-child { border-bottom: none; }
+  .bank-row .label { color: var(--muted); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+  .bank-row .value { color: var(--ink); font-weight: 600; text-align: right; word-break: break-word; }
+  .copy-btn {
+    background: none;
+    border: 1px solid var(--gold);
+    color: var(--saffron-dark);
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    margin-left: 0.5rem;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .copy-btn:hover { background: var(--gold-light); }
+  .copy-btn.copied { background: #2d8a3e; color: white; border-color: #2d8a3e; }
+
+  .qr-card { text-align: center; }
+  .qr-card img {
+    max-width: 100%;
+    width: 260px;
+    height: auto;
+    background: white;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 2px solid var(--gold);
+    margin: 0.5rem 0 1rem;
+  }
+  .upi-id {
+    background: var(--cream-warm);
+    padding: 0.85rem 1rem;
+    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+    color: var(--maroon);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    word-break: break-all;
+  }
+  .upi-apps {
+    margin-top: 1rem;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+
+  .shloka {
+    margin-top: 2.5rem;
+    text-align: center;
+    background: rgba(253, 248, 237, 0.1);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid rgba(232, 201, 122, 0.3);
+  }
+  .shloka .sanskrit { color: var(--gold-light); font-style: italic; margin-bottom: 0.5rem; font-size: 1.05rem; }
+  .shloka .meaning { color: var(--cream); opacity: 0.85; font-size: 0.9rem; }
+
+  /* ===== CONTACT + MAP ===== */
+  .contact { background: var(--cream); }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  .contact-info-card, .contact-form-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+  }
+  .contact-info-card h3, .contact-form-card h3 {
+    color: var(--maroon);
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+  }
+  .info-row { padding: 0.75rem 0; border-bottom: 1px dashed var(--border); }
+  .info-row:last-child { border-bottom: none; }
+  .info-row .info-label { color: var(--muted); font-size: 0.85rem; font-weight: 600; }
+  .info-row .info-value { color: var(--ink); }
+  .info-row a { color: var(--saffron-dark); text-decoration: none; }
+  .info-row a:hover { text-decoration: underline; }
+
+  form .field { margin-bottom: 1rem; }
+  form label {
+    display: block;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    margin-bottom: 0.35rem;
+    font-weight: 500;
+  }
+  form input, form textarea {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background: var(--cream);
+    color: var(--ink);
+    transition: border-color 0.2s, background 0.2s;
+  }
+  form input:focus, form textarea:focus {
+    outline: none;
+    border-color: var(--saffron);
+    background: white;
+  }
+  form textarea { min-height: 110px; resize: vertical; }
+  form button[type="submit"] {
+    background: linear-gradient(135deg, var(--saffron) 0%, var(--maroon) 100%);
+    color: white;
+    padding: 0.85rem 1.75rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  form button[type="submit"]:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(217, 119, 6, 0.4); }
+  .form-note { font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem; }
+
+  .map-wrap {
+    margin-top: 2.5rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 2px solid var(--gold);
+  }
+  .map-wrap iframe { display: block; width: 100%; height: 400px; border: 0; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--maroon-dark);
+    color: var(--cream);
+    padding: 3rem 1.25rem 1.5rem;
+    text-align: center;
+  }
+  .footer-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+  }
+  .footer-brand img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+  }
+  .footer-brand-text { text-align: left; }
+  .footer-brand-text .en {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+  .footer-brand-text .kn { color: var(--cream); font-size: 0.95rem; }
+
+  .footer-info { margin-bottom: 1.5rem; opacity: 0.9; font-size: 0.95rem; }
+  .footer-info a { color: var(--gold-light); text-decoration: none; }
+  .footer-info a:hover { text-decoration: underline; }
+  .footer-bottom {
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(232, 201, 122, 0.3);
+    font-size: 0.85rem;
+    opacity: 0.7;
+  }
+  .jai { color: var(--gold-light); font-weight: 600; margin: 0 0.5rem; }
+
+  /* ===== TOAST ===== */
+  .toast {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--maroon-dark);
+    color: var(--cream);
+    padding: 0.85rem 1.5rem;
+    border-radius: 6px;
+    box-shadow: var(--shadow-lg);
+    z-index: 1000;
+    opacity: 0;
+    transition: transform 0.3s, opacity 0.3s;
+    font-weight: 500;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 880px) {
+    .menu-toggle { display: block; }
+    nav ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--cream);
+      flex-direction: column;
+      padding: 1rem;
+      gap: 0;
+      border-bottom: 3px solid var(--gold);
+      box-shadow: var(--shadow);
+    }
+    nav ul.open { display: flex; }
+    nav ul li { width: 100%; }
+    nav a { display: block; padding: 0.85rem 0.5rem; border-bottom: 1px solid var(--border); }
+    nav a.donate-btn { margin-top: 0.5rem; text-align: center; }
+
+    .about-grid, .donate-grid, .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .about-image img { width: 280px; }
+
+    section { padding: 3rem 1rem; }
+    .hero { padding: 3rem 1rem 4rem; }
+  }
+
+  @media (max-width: 480px) {
+    .brand-text .en { font-size: 1rem; }
+    .brand-text .kn { font-size: 0.75rem; }
+    .brand img { width: 44px; height: 44px; }
+    .hero-cta { flex-direction: column; }
+    .hero-cta .btn { width: 100%; }
+    .bank-row { flex-direction: column; gap: 0.25rem; }
+    .bank-row .value { text-align: left; }
+    .donate-card { padding: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span class="om">ॐ</span>
+  Sri Rama Seva Public Religious Trust® · Bengaluru
+  <span class="om">ॐ</span>
+</div>
+
+<!-- HEADER / NAV -->
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#" class="brand">
+      <img src="assets/logo.jpg" alt="Sri Rama Seva Public Religious Trust logo" />
+      <span class="brand-text">
+        <span class="en">Sri Rama Temple</span>
+        <span class="kn">ಶ್ರೀ ರಾಮ ಮಂದಿರ · ನಿತೇಶ್ ರಿಯೊ</span>
+      </span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav>
+      <ul id="primary-nav">
+        <li><a href="#about">About</a></li>
+        <li><a href="#purpose">Purpose</a></li>
+        <li><a href="#transparency">Trust</a></li>
+        <li><a href="#seva">Seva</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#donate" class="donate-btn">Donate Now</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="om-symbol">ॐ</div>
+    <h1>Sri Rama Temple</h1>
+    <div class="kn-title kn">ಶ್ರೀ ರಾಮ ಮಂದಿರ · ನಿತೇಶ್ ರಿಯೊ ಲೇಔಟ್</div>
+    <p class="tagline">"Temple = Bhakti + Seva + Community"<br />A spiritual, cultural and dharmic centre dedicated to Bhagwan Sri Rama Parivara.</p>
+    <div class="hero-cta">
+      <a href="#donate" class="btn btn-primary">Donate Now</a>
+      <a href="#about" class="btn btn-outline">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-kn kn">ನಮ್ಮ ಬಗ್ಗೆ</div>
+    <h2 class="section-title">About the Temple</h2>
+    <div class="section-divider">۞</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p><strong>Sri Rama Temple</strong>, under the guidance and management of <strong>Sri Rama Seva Public Religious Trust®</strong>, is being established at <strong>Nitesh Rio Layout</strong>, dedicated to <strong>Bhagwan Sri Rama Parivara</strong> and the eternal principles of <strong>Sanatana Dharma</strong>.</p>
+        <p>The Temple is envisioned as a spiritual, cultural and dharmic centre for the entire devotee community of <strong>Nitesh Rio, Apurva, VGC, Aditya Harmony</strong> and surrounding neighbourhoods — serving present and future generations with devotion and sanctity.</p>
+        <p>With humility and faith, the Trust invites devotees, well-wishers and members of the community to participate in this sacred endeavour through <strong>voluntary donations and seva</strong>.</p>
+      </div>
+      <div class="about-image">
+        <img src="assets/deity.png" alt="Sri Rama Parivara — Sita, Rama, Lakshmana and Hanuman" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PURPOSE -->
+<section class="purpose" id="purpose">
+  <div class="container">
+    <div class="section-kn kn">ದಾನದ ಉದ್ದೇಶ</div>
+    <h2 class="section-title">Purpose of Donations</h2>
+    <div class="section-divider">۞</div>
+    <p style="text-align:center; max-width:700px; margin:0 auto; color:var(--ink-soft);">All donations received shall be utilised <strong>solely and exclusively</strong> for the following purposes:</p>
+    <div class="card-grid">
+      <div class="card">
+        <span class="card-icon">🛕</span>
+        <h3>Construction</h3>
+        <p>Construction, development and consecration of Sri Rama Temple.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🪔</span>
+        <h3>Daily Pujas</h3>
+        <p>Performance of daily pujas, rituals, festivals and traditional observances.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🏛️</span>
+        <h3>Maintenance</h3>
+        <p>Maintenance, upkeep and essential administrative requirements of the temple.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🤝</span>
+        <h3>Community</h3>
+        <p>Promotion of dharmic, spiritual and community-oriented activities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPARENCY -->
+<section class="transparency" id="transparency">
+  <div class="container">
+    <div class="section-kn kn">ಪಾರದರ್ಶಕತೆ ಮತ್ತು ವಿಶ್ವಾಸ</div>
+    <h2 class="section-title">Transparency &amp; Trust</h2>
+    <div class="section-divider">۞</div>
+    <div class="trust-points">
+      <div class="trust-point">
+        <span class="check">✦</span>
+        <p>Sri Rama Temple is a <strong>non-profit, public religious institution</strong>.</p>
+      </div>
+      <div class="trust-point">
+        <span class="check">✦</span>
+        <p><strong>No Trustee or office-bearer</strong> receives any salary, remuneration or material benefit.</p>
+      </div>
+      <div class="trust-point">
+        <span class="check">✦</span>
+        <p>Accounts are properly maintained and <strong>audited annually</strong>.</p>
+      </div>
+      <div class="trust-point">
+        <span class="check">✦</span>
+        <p>All donations and contributions vest <strong>solely with the Temple</strong> for dharmic purposes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEVA -->
+<section class="seva" id="seva">
+  <div class="container">
+    <div class="section-kn kn">ಸೇವೆಯ ಮಾರ್ಗಗಳು</div>
+    <h2 class="section-title">Ways to Contribute</h2>
+    <div class="section-divider">۞</div>
+    <p style="text-align:center; max-width:720px; margin:0 auto; color:var(--ink-soft);">This Temple is <em>by the devotees and for the devotees</em>. Every offering — small or large — is an act of bhakti and seva.</p>
+
+    <div class="seva-grid">
+      <!-- Trustee Seva -->
+      <div class="seva-card">
+        <div class="seva-card-header">
+          <h3>Trustee Seva</h3>
+          <div class="seva-amount">₹1,00,000</div>
+        </div>
+        <div class="seva-card-body">
+          <p>Devotees wishing to take part in regular Rama Seva and temple administration may offer a <strong>minimum seva contribution of ₹1,00,000</strong>, payable in two installments (February &amp; March).</p>
+          <p>The trusteeship tenure is <strong>four years</strong>, during which trustees actively participate in temple activities and key decisions, as per Trust by-laws.</p>
+          <div class="seva-contacts">
+            <strong>To participate, please contact:</strong>
+            <a href="tel:+919972988922">📞 Ravi Hebbar — 99729 88922</a>
+            <a href="tel:+919900051507">📞 Subhash — 99000 51507</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mahadani Seva -->
+      <div class="seva-card">
+        <div class="seva-card-header">
+          <h3>Mahadani Seva</h3>
+          <div class="seva-amount">₹3,00,000+</div>
+        </div>
+        <div class="seva-card-body">
+          <p>Contributions of <strong>₹3,00,000 and above</strong> will be received with due reverence.</p>
+          <p>The donor's name will be honoured on a <strong>commemorative plaque</strong> at the temple as a lasting mark of their seva.</p>
+          <div class="seva-contacts">
+            <strong>To contribute:</strong>
+            <a href="tel:+919972988922">📞 Ravi Hebbar — 99729 88922</a>
+            <a href="tel:+919900051507">📞 Subhash — 99000 51507</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Materials Seva -->
+      <div class="seva-card">
+        <div class="seva-card-header">
+          <h3>Materials Seva</h3>
+          <div class="seva-amount">By offering</div>
+        </div>
+        <div class="seva-card-body">
+          <p>Devotees may also support the temple by offering <strong>materials or the equivalent amount</strong>.</p>
+          <p>Kindly coordinate with the seva coordinators below to understand current temple requirements.</p>
+          <div class="seva-contacts">
+            <strong>Coordinators:</strong>
+            <a href="tel:+919880553153">📞 Dhananjay — 98805 53153</a>
+            <a href="tel:+919900034051">📞 Shankar — 99000 34051</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DONATE -->
+<section class="donate" id="donate">
+  <div class="container">
+    <div class="section-kn kn">ದಾನ ವಿವರಗಳು</div>
+    <h2 class="section-title">Donation Details</h2>
+    <div class="section-divider">۞</div>
+    <p style="text-align:center; max-width:720px; margin:0 auto 1rem; color:var(--cream); opacity:0.95;">We humbly seek your donations, support and prayers to make this divine vision a reality.</p>
+
+    <div class="donate-grid">
+      <!-- Bank Card -->
+      <div class="donate-card">
+        <h3>🏦 Bank Transfer</h3>
+        <div class="bank-details">
+          <div class="bank-row">
+            <span class="label">Account Name</span>
+            <span class="value">Sri Rama Seva Public Religious Trust</span>
+          </div>
+          <div class="bank-row">
+            <span class="label">Account No.</span>
+            <span class="value">
+              <span id="acct-no">44855519764</span>
+              <button class="copy-btn" data-copy="44855519764" data-label="Account number">Copy</button>
+            </span>
+          </div>
+          <div class="bank-row">
+            <span class="label">IFSC Code</span>
+            <span class="value">
+              <span>SBIN0064949</span>
+              <button class="copy-btn" data-copy="SBIN0064949" data-label="IFSC code">Copy</button>
+            </span>
+          </div>
+          <div class="bank-row">
+            <span class="label">Branch</span>
+            <span class="value">BSK 6th Stage, Thurahalli Road</span>
+          </div>
+          <div class="bank-row">
+            <span class="label">MICR</span>
+            <span class="value">560002625</span>
+          </div>
+          <div class="bank-row">
+            <span class="label">Bank</span>
+            <span class="value">State Bank of India (SBI)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- QR Card -->
+      <div class="donate-card qr-card">
+        <h3>📱 Scan &amp; Pay (UPI)</h3>
+        <img src="assets/upi_qr.png" alt="UPI QR code for Sri Rama Seva Public Religious Trust" />
+        <div>
+          <span class="upi-id">
+            sriramasevaprt9764@sbi
+            <button class="copy-btn" data-copy="sriramasevaprt9764@sbi" data-label="UPI ID">Copy</button>
+          </span>
+        </div>
+        <p class="upi-apps">Works with GPay · PhonePe · Paytm · BHIM · YONO SBI · WhatsApp Pay</p>
+      </div>
+    </div>
+
+    <div class="shloka">
+      <p class="sanskrit">न धर्मार्थं विना दानं, न दानं विनया विना ।<br />सेवया तु समं पुण्यं नान्यदस्ति महात्मनाम् ॥</p>
+      <p class="meaning"><em>Charity without Dharma has no value, and charity without humility is incomplete. For noble souls, no merit equals that earned through selfless seva.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-kn kn">ಸಂಪರ್ಕಿಸಿ</div>
+    <h2 class="section-title">Contact &amp; Visit</h2>
+    <div class="section-divider">۞</div>
+
+    <div class="contact-grid">
+      <div class="contact-info-card">
+        <h3>Get in Touch</h3>
+        <div class="info-row">
+          <div class="info-label">📍 Address</div>
+          <div class="info-value">Nitesh Rio Layout, Adjacent Vakil Garden City,<br />Off Kanakapura Road, Bengaluru – 560109</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">✉️ Email</div>
+          <div class="info-value"><a href="mailto:sriramaseva.prtrust@gmail.com">sriramaseva.prtrust@gmail.com</a></div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">📞 Trust Members</div>
+          <div class="info-value">
+            <a href="tel:+919972988922">Ravi Hebbar — 99729 88922</a><br />
+            <a href="tel:+919900051507">Subhash — 99000 51507</a>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">📞 Seva Coordinators</div>
+          <div class="info-value">
+            <a href="tel:+919880553153">Dhananjay — 98805 53153</a><br />
+            <a href="tel:+919900034051">Shankar — 99000 34051</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3>Send Us a Message</h3>
+        <!--
+          ============================================================
+          IMPORTANT: To activate this form, sign up at https://formspree.io
+          (free tier: 50 submissions/month) using the temple's Gmail.
+          Then replace YOUR_FORMSPREE_ID below with the ID Formspree gives you.
+          Until then, the form will not submit.
+          ============================================================
+        -->
+        <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+          <div class="field">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required placeholder="Full name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="How would you like to participate or what would you like to know?"></textarea>
+          </div>
+          <button type="submit">Send Message 🙏</button>
+          <p class="form-note">We will respond to your message at the earliest. Jai Shri Ram!</p>
+        </form>
+      </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps?q=Nitesh+Rio+Layout+Kanakapura+Road+Bengaluru+560109&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Map showing Nitesh Rio Layout, Off Kanakapura Road, Bengaluru">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">
+    <img src="assets/logo.jpg" alt="Trust logo" />
+    <div class="footer-brand-text">
+      <div class="en">Sri Rama Seva Public Religious Trust®</div>
+      <div class="kn">ಶ್ರೀ ರಾಮಸೇವಾ ಪಬ್ಲಿಕ್ ರಿಲೀಜಿಯಸ್ ಟ್ರಸ್ಟ್®</div>
+    </div>
+  </div>
+  <div class="footer-info">
+    Nitesh Rio Layout, Adjacent Vakil Garden City, Off Kanakapura Road, Bengaluru – 560109<br />
+    <a href="mailto:sriramaseva.prtrust@gmail.com">sriramaseva.prtrust@gmail.com</a>
+  </div>
+  <div class="footer-bottom">
+    <span class="jai">|| ಜೈ ಶ್ರೀರಾಮ್ ||</span> · <span class="jai">|| Jai Shri Ram ||</span> · <span class="jai">|| जय श्री राम ||</span><br />
+    © <span id="year"></span> Sri Rama Seva Public Religious Trust®. All rights reserved.
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast">Copied!</div>
+
+<script>
+  // Mobile menu toggle
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navList = document.getElementById('primary-nav');
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navList.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', isOpen);
+  });
+  // Close mobile menu when a link is clicked
+  navList.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      navList.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Copy buttons
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+  }
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copy;
+      const label = btn.dataset.label || 'Text';
+      try {
+        await navigator.clipboard.writeText(text);
+        const original = btn.textContent;
+        btn.textContent = '✓ Copied';
+        btn.classList.add('copied');
+        showToast(`${label} copied: ${text}`);
+        setTimeout(() => {
+          btn.textContent = original;
+          btn.classList.remove('copied');
+        }, 2000);
+      } catch (e) {
+        // Fallback for older browsers
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(`${label} copied`);
+      }
+    });
+  });
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
